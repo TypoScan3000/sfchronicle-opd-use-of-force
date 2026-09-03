@@ -41,7 +41,7 @@ def startapp(app_name):
     local("python manage.py startapp {0}".format(app_name))
     local("mv {0} {1}/apps/".format(app_name, project_name))
 
-    # make managment command directory
+    # make management command directory
     local("mkdir {0}/apps/{1}/management".format(project_name, app_name))
     local("mkdir {0}/apps/{1}/management/commands".format(
         project_name, app_name
@@ -137,7 +137,7 @@ def clear(app_name, model_name):
 @task
 def destroy():
     """
-    destoys the database and django project. Be careful!
+    destroys the database and django project. Be careful!
     """
     log("You are about to mothball this entire project.\n", "red")
     log("Please type the project name to destroy it: ", "red")

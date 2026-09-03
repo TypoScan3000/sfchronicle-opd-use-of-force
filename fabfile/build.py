@@ -36,7 +36,7 @@ def npm(command, args='', option=''):
 @task
 def scaffold(skip_install=''):
     """
-    Setup frontend management for Django project with yo, grunt and bower.
+    Set up frontend management for Django project with yo, grunt and bower.
     See 'https://github.com/cirlabs/generator-newsapp' for more information.
 
     Skip installing npm modules by running fab scaffold:skip-install

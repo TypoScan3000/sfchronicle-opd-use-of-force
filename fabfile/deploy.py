@@ -62,7 +62,7 @@ except IOError:
 @task
 def gzip_assets():
     """
-    GZIP files in the static directory and places files in the gzip directory.
+    GZIPs files in the static directory and places files in the gzip directory.
     """
     local("cd {0}; python ./lib/gzip_assets.py".format(pwd))
 
@@ -200,7 +200,7 @@ def reset():
 
 @task
 def invalidate_buildpath():
-    """Invalidate Cloudfront cache when pushed to production"""
+    """Invalidate CloudFront cache when pushed to production"""
     raise NotImplementedError
 
 @task
